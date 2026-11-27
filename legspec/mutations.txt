@@ -1,0 +1,12 @@
+# Mutation deck (11). Icon glyphs: PASS=thorny yellow ring, TACKLE=splat, SPRINT=arrow, FOUL=fist
+788|Giant Body|IMPOSING (Only players with 3 Star Power or more can be committed to this matchup.)
+789|Extra Eye|HYPNOTIC GAZE (When played, choose 1 opposing player; that player loses all printed abilities until the end of the turn.)
+790|Tail|Response: After being assigned a Mutation this player may choose one of his skills to use immediately.
+791|Slippery Hands|[icon PASS] Response: After resolving his skills, this player can no longer become the ball carrier.
+792|Claws|[icon TACKLE] FRENZY (When this player attempts a tackle, increase his Star Power by one during the tackle attempt.)
+793|Horns|[power +1] This player's Power is increased by 1.
+794|Second Head|THICK SKULL (When an opposing player successfully tackles this player, roll 2 dice. If you roll SPLAT SPLAT, this player does not become downed, and the opposing player becomes downed instead.)
+795|Tentacles|[icon SPRINT] (flavor only)
+796|Too Many Mutations|[power -3] This player's Power is reduced by 3, down to a minimum of 0.
+797|Additional Arms|INTERCEPTION (If an opposing player would become the ball carrier, roll a dice: on SPLAT, this player becomes the ball carrier instead.)
+798|Secret Purpose|[icon FOUL] (flavor only)

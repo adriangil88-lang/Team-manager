@@ -1,0 +1,269 @@
+# id|deck|name|up|down|skill icons (alt sets '/')|text|copies   (downed icons: ver legspec/downed.txt)
+551|Lizard|Kroxigor|4|2|tackle|PREHENSILE TAIL (When this player successfully tackles an opposing ball carrier, you may put the ball on this player.)|1
+552|Lizard|Skink|1|0|pass|FRAIL (When this player becomes downed during a tackle, he becomes injured.) DUMP-OFF (If this player would become the ball carrier or drop the ball, you may move the ball to a friendly player at this matchup.)|5
+553|Lizard|Saurus Sprinter|3|1|sprint|GUARD (When an opposing player successfully tackles 1 of your players, you may apply the dice result to this player instead.) Response: When this player becomes the ball carrier, he may use SPRINT.|3
+554|Lizard|Saurus Blitzer|3|1|tackle|Response: When this player attempts to tackle an opposing player, you may reroll 1 of the tackle dice once.|3
+555|Slaanesh|Slaanesh Minotaur|4|3|cheat,sprint|GUARD. Response: When this player becomes downed, he gains TACKLE. If this player successfully tackles an opposing player, while he is down he gains F.|1
+556|Slaanesh|Enslaved Lineman|0|1||GUARD|4
+557|Slaanesh|Chaos Warrior|3|1|tackle,cheat|When you commit this player to a matchup: You may down a friendly player at this matchup to immediately gain TACKLE.|2
+558|Slaanesh|Slaangors|3|1|tackle|Response: When this player successfully tackles an opposing player, he may use FOUL skill.|3
+559|Slaanesh|Slaanesh Deamonette|1|1|pass|When you commit this player to a matchup: Put a Seduce token on another player at this matchup. Response: When this player is downed, down each other player at this matchup with a Seduce token on them. SUCCUBUS (Increase her Star Power by 1 for each downed players at this matchup.)|2
+560|ElvenVeteran(normal)|Elven Union Champion|3|2|tackle,sprint|Response: This player gains 1 Star Power as long as another player on the same team is the ball carrier.|1
+561|ElvenVeteran(VETERAN)|Elven Union Champion|3|2|tackle,sprint|Response: This player gains 1 Star Power as long as another player on the same team is the ball carrier. Response: If this player successfully tackles an opponent of Star Power 3 or more, you gain F. FREEBOOTER (cf Rules.)|1
+562|ElvenVeteran(normal)|Elven Union Lineman|1|0||GUARD|4
+563|ElvenVeteran(normal)|Elven Union Catcher|2|1|sprint,pass||2
+564|ElvenVeteran(normal)|Elven Union Blitzer|3|1|tackle|STRIP BALL (Instead of using TACKLE, you may place the ball at midfield.)|3
+565|ElvenVeteran(normal)|Elven Union Thrower|2|1|pass,pass||2
+566|ElvenVeteran(VETERAN)|Elven Union Lineman|1|1|sprint|GUARD. FREEBOOTER (After drafting this player, return 1 player from your roster to the game box. Then shuffle your roster to create a new Team deck.)|4
+567|ElvenVeteran(VETERAN)|Elven Union Catcher|3|1|sprint,pass|SURE HANDS (If this player is the ball carrier and becomes downed, he does not drop the ball.) FREEBOOTER|2
+568|ElvenVeteran(VETERAN)|Elven Union Blitzer|3|2|tackle,cheat|Response: If this player successfully tackles an opponent, he gains PASS. Response: When this player becomes the ball carrier, he gains F. FREEBOOTER|3
+569|ElvenVeteran(VETERAN)|Elven Union Thrower|2|1|pass,pass|DUMP-OFF. FREEBOOTER|2
+570|HighElves|High Elf Noble|3|0|sprint|When you commit this player to a matchup: You may look at a Cheat token on another player at this matchup. You may leave it or discard it (if you discard it, assign a new Cheat token to that player). DODGE (During a tackle attempt against this player, you may force the opposing player to reroll all tackle dice once.)|1
+571|HighElves|High Elf Lineman|1|0||GUARD. DODGE|4
+572|HighElves|High Elf Catcher|2|0|pass|SURE HANDS|2
+573|HighElves|High Elf Blitzer|3|0|tackle|VETERAN (If this player fails a tackle attempt, he may reroll all his tackle dice once.)|3
+574|HighElves|High Elf Thrower|2|0|pass|DUMP-OFF. DODGE|2
+575|Halflings|Halfling Lineman|1|0||GUARD|4
+576|Halflings|Treeman|4|2|tackle|THROW TEAM-MATE (When played, you may move 1 of your players from this matchup to a different matchup. If the moved player was the ball carrier, give the ball to any of your players at this matchup.) FEND (If an opposing player successfully tackles this player, you may stand 1 of your other downed players at this matchup.)|2
+577|Halflings|Halfling Chef|2|1|pass|When you commit this player to a matchup: Assign him a Food token. Also assign a Food token to all of your other players at the same matchup.|2
+# Moon: MANN=crescent icon/light bg ; MORR=white-circle icon/black bg. Skill icons MANNCHG / MORRCHG = mandatory Moon Phase change skill (always last).
+578|Halflings|Halfling Glutton|3|0|tackle|Response: When this player successfully tackles an opponent, he gains a Food token. DAUNTLESS (When this player attempts to tackle an opposing player whose Star Power is higher than this player's Star Power, roll only 1 die and apply the result.)|2
+579|Halflings|Halfling Runner|1|0|sprint|When you commit this player to a matchup: Assign him a Food token. Also assign a Food token to one of your other players at the same matchup.|2
+580|Necro|Flesh Golem|4|2|tackle,MANNCHG|GUARD. [MANN] During a tackle attempt against this player, this player's Star Power is increased by 2. [MORR] When this player attempts to tackle an opposing player, this player's Star Power is increased by 1.|1
+581|Necro|Necro Zombie (crescent)|1|0|MANNCHG|GUARD|2
+582|Necro|Necro Zombie (circle)|1|0|MORRCHG|GUARD|2
+583|Necro|Necro Ghoul|2|0|pass,sprint,MORRCHG|[MANN] When you commit this player to a matchup, this player gains SPRINT.|2
+584|Necro|Necro Werewolf|2|1|MORRCHG|[MANN] When you commit this player to a matchup he gains PASS and SPRINT. [MORR] When you commit this player to a matchup, this player gains TACKLE and FRENZY (When this player attempts a tackle, increase his Star Power by one during the tackle attempt.)|3
+585|Necro|Necro Revenant|3|1|tackle,MANNCHG|[MORR] When you commit this player to a matchup, this player gains CHEAT and FRENZY.|2
+586|Khemri|Tomb Guardian|4|1|tackle,cheat|ROT (When this player misses a BONES attempt, roll a die. On a SKULLFACE result, this player becomes injured.) [PHARAOH ability] DIRTY PLAYER (If this player injures an opposing player, gain F.)|1
+587|Khemri|Tomb Prince|2|?|tackle,PHARAOH|When you commit this player to a matchup: All of your players at this matchup may become standing. IMMORTAL (This player can't become downed or injured.)|?
+588|Khemri|Skeleton Lineman|1|0||GUARD (When an opposing player successfully tackles 1 of your players, you may apply the dice result to this player instead.) Response: if downed during a tackle attempt, roll a die; on SKULLFACE becomes injured.|?
+589|Khemri|Thro-Ra|2|1|pass|[PHARAOH ability] When committed gains SPRINT.|?
+590|Khemri|Blitz-Ra|3|1|tackle,cheat|ROT. [PHARAOH ability] FRENZY.|?
+591|Underworld|Underworld Goblin Runner|1|0|sprint|STUNTY. [W2] When you commit this player to a matchup: Gain PASS. [W4] When you commit this player to a matchup: Gain FOUL. Downed icon: foul [W2]. Produces Warpstone 1.|1
+592|Underworld|Underworld Goblin Runner|1|0|sprint|STUNTY. [W2] When you commit this player to a matchup: Gain PASS. [W4] When you commit this player to a matchup: Gain FOUL. Downed icon: foul [W2]. Produces Warpstone 1.|1
+593|Underworld|Warpstone Troll|4|2|tackle,cheat|[W3] THICK SKULL (When an opposing player successfully tackles this player, roll 2 dice. If you roll 2 TACKLE faces, this player does not become downed and the opposing player becomes downed instead.) [W5] Increase this player's Star Power by 1. Downed icon: regen [W3]. Produces Warpstone 2.|1
+594|Underworld|Underworld Skaven Blitzer|3|1|cheat,tackle|[W2] Response: If this player injures an opposing player, gain TACKLE. Produces Warpstone 1.|1
+595|Underworld|Underworld Skaven Blitzer|3|1|cheat,tackle|[W2] Response: If this player injures an opposing player, gain TACKLE. Produces Warpstone 1.|1
+596|Underworld|Underworld Linerat|1|0||GUARD. [W3] When you commit this player to a matchup: Gain TACKLE. Produces W1.|?
+597|Underworld|Underworld Goblin|1|0|cheat|[W2] OVERRUN (After committing this player, reveal top card of your Team Deck. If revealed player has 2 or less standing Star Power, commit it to the same matchup and resolve his abilities. Otherwise discard it and this player gains CHEAT.) Produces W1.|?
+598|Underworld|Underworld Skaven Thrower|2|0|pass|[W2] SURE HANDS. Produces W1.|?
+620|Ethereal|Queen of Thorns|4|1||TERRIFYING SHOUT (Opposing players committed at this matchup cannot use their TACKLE PASS CHEAT FOUL skills.)|?
+621|Ethereal|Vengeful Spirits|3|1|tackle,cheat|(flavor text only)|?
+622|Ethereal|Ethereal Lineman|1|0||Response: When any friendly player becomes downed, you may discard this player. The friendly player becomes standing.|?
+623|Ethereal|Wraith|2|0|pass|DUMP-OFF (If this player would become the ball carrier or drop the ball, you may move the ball to a friendly player at this matchup.)|?
+624|Ethereal|Banshee|2|1|sprint/pass|When you commit this player to a matchup: If you do not use this player's skills, you may move a friendly player from another matchup to this one.|?
+625|Slann|Slann Kroxigor|4|1|tackle,tackle|THICK BONES (This player may only be tackled by players with equal or higher Star Power. When attempting a tackle targeting this player, the opponent always rolls 2 dice and the tackle only succeeds on 2 TACKLE faces.)|?
+626|Slann|Slann Lineman|1|0||GUARD.|?
+627|Slann|Slann Catcher|2|0|pass|LONG LEGS (When this player becomes the ball carrier, he gains SPRINT.)|?
+628|Slann|Slann Blitzer|3|1|tackle|DIVE (When you commit this player to a matchup, you may roll 1 die. On TACKLE face, this player gains SPRINT.)|?
+629|Squigg|Giant Squig 2/2|0|0||If you have the Giant Squig part (1/2) in your hand, you may assign these 2 cards to a matchup, then draw a new player from your team deck to your hand. Otherwise you may discard this card to draw another one. (power 0, no skills)|?
+630|Squigg|Giant Squig 1/2|5|3|tackle,cheat|Same text as 2/2. Downed icon: regen.|?
+631|Squigg|Edible Goblin|1|0||GUARD.|?
+632|Squigg|Skipping Squig|2|1|sprint,pass|Response: When this player drops the ball, he gains CHEAT.|?
+633|Squigg|Hungry Squig|1|1|tackle|When you commit this player to a matchup: This player may Ingest a friendly player committed to the same matchup to increase his Star Power by 2 during his next tackle attempt. Place the ingested player under this player.|?
+634|Squigg|Cave Squig|3|1|tackle,tackle|Response: If this player injures a non-Star opposing player, he may Ingest this player. Place the ingested player under this player.|?
+656|Khorne|Possessed Gladiator|1|0|tackle|FRENZY (When this player attempts a tackle, increase his Star Power by one during the tackle attempt.)|?
+657|Khorne|Bloodthirster Daemon|4|2|tackle|TRAMPLE (When this player successfully tackles an opposing player, he may attempt another tackle against the same player. Both players use their downed Star Power.)|?
+658|Khorne|Herald of Khorne|3|1|tackle,cheat|FRANTIC (When this player attempts to tackle an opposing player, regardless of Star Power difference, roll 2 dice and apply both results. If both results would cause a standing player to become injured, ignore any abilities that occur when the player becomes downed.)|?
+659|Khorne|Bloodletter Daemon|2|1|tackle|DIRTY PLAYER (If this player injures an opposing player, gain FAN flag.)|?
+660|Bretonnian|Bretonnian Lineman|1|0|cheat||?
+661|Bretonnian|Bretonnian Lineman|1|0||GUARD.|?
+662|Bretonnian|Bretonnian Lineman|1|0|pass||?
+663|Bretonnian|Bretonnian Lineman|1|0|tackle||?
+664|Bretonnian|Bretonnian Lineman|1|0|sprint||?
+665|Bretonnian|Knight|4|2|sprint,pass,tackle|GUARD. HONOURABLE MAN (This player can not tackle a downed player.) WIDOWS AND ORPHANS (This player gains 1 Star Power if at least one friendly player at the same matchup is downed.)|?
+666|Bretonnian|Bretonnian Blitzer|3|2|tackle|GUARD. HONOURABLE MAN.|?
+667|Bretonnian|Bretonnian Thrower|2|1|pass|GUARD.|?
+689|Ogre|Launcher Ogre|4|1|pass|When you commit this player to a matchup: You may down a Snotling player committed to the same matchup to allow this player to immediately use the TACKLE skill with his Star Power increased by 1.|?
+690|Ogre|Strategist Ogre|4|2|cheat,tackle,foul||?
+691|Ogre|Eager Ogre|4|1|tackle,cheat||?
+692|Ogre|Enormous Ogre|4|1|tackle,tackle|BONEHEAD (Each time this player attempts a tackle, roll one die. On a blank result this player forgets what he is doing and his turn ends immediately.)|?
+693|Ogre|Snotling|0.5|0|sprint|HURL SNOTLING (When committed, if an Ogre (or Star Player Ogre) from the Ogre team is already committed, roll a die. On TACKLE this player may immediately use the PASS skill. On a X result this player becomes injured.)|?
+694|Renegade|Renegade Ork|2|1|pass|SURE HANDS.|?
+695|Renegade|Renegade Troll|4|2|tackle,pass|JUGGERNAUT (When this player attempts a tackle, opposing players cannot use the Guard ability.)|?
+696|Renegade|Renegade Minotaur|4|1|tackle|LONER (While this player is the only one of your players committed to this matchup, increase his Star Power by 1.)|?
+697|Renegade|Renegade Dark Elf|3|1|sprint/tackle,pass|DAUNTLESS (When this player attempts to tackle an opposing player whose Star Power is higher than this player's, roll only one die and apply the result.)|?
+698|Renegade|Renegade Goblin|2|0|cheat,pass|STUNTY (During a tackle attempt against this player, this player's Star Power is equal to the tackling player's Star Power.)|?
+699|Renegade|Renegade Skaven|2|1|pass,sprint||?
+700|Renegade|Renegade Lineman|1|0|cheat||?
+701|Renegade|Renegade Human|3|1|tackle,pass|DIRTY PLAYER (If this player injures an opposing player, gain FAN flag.)|?
+702|Norse|Yhetee|4|1|tackle|FRIGHTENING (During a tackle attempt by this player, the target player can not use abilities before, during or after the attempt.) SAVAGE (This player's Tackle skill is mandatory.)|?
+703|Norse|Norse Lineman|1|0||GUARD.|?
+704|Norse|Norse Thrower|2|1|pass|DUMP-OFF.|?
+705|Norse|Norse Berserker|3|1|tackle|FRANTIC.|?
+706|Norse|Norse Runner|2|0|pass|Response: When the ball is placed on this player, he gains SPRINT.|?
+707|Norse|Ulfwerener|3|0|tackle,cheat|SAVAGE.|?
+729|Amazon|Amazon Thrower|2|1|pass|DUMP-OFF. DODGE (During a tackle attempt against this player, you may force the opposing player to reroll all tackle dice once.)|?
+730|Amazon|Amazon Linewoman|1|0||DODGE.|?
+731|Amazon|Amazon Catcher|2|1|sprint|SURE HANDS. DODGE.|?
+732|Amazon|Amazon Warrior|3|1|tackle|FRENZY.|?
+733|Amazon|Amazon Blitzer|3|1|pass/sprint,tackle|DODGE.|?
+782|Tzeentch|Human Adept Lineman|1|0||GUARD.|?
+783|Tzeentch|Sorcerer of Tzeentch|3|0|pass,sprint|Response: If this player discards a friendly player with a Power of 3 or more using his SPRINT-icon ability, gain 1 Mutation. Downed icon: regen.|?
+784|Tzeentch|Tzaangor|3|1|tackle/foul|Response: When this player injures an opposing player with a Power of 2 or less, gain 1 Mutation.|?
+785|Tzeentch|Pink Horror|2|0 (downed shows blank-0 symbol)||GUARD. Response: When this player becomes downed, discard him. Assign 2 Blue Horror players to this matchup.|?
+786|Tzeentch|Chaos Spawn|2|1|tackle,pass/cheat,tackle|Response: When this player successfully tackles an opposing player with a Power equal to or greater than his own, gain 1 Mutation.|?
+787|Tzeentch|Blue Horror|1|1||When you commit this player to a matchup: Gain 1 Mutation. Response: When this player becomes injured, remove him from the game. Scoreboard phase: remove this player from the game.|?
+799|Kislev|Kislev Lineman|1|0||GUARD.|?
+800|Kislev|Bear Trainer|2|1|foul|BEAST TRAINER (Friendly Savage players do not have to tackle when this player is present in the same matchup.) Downed icon: sprint.|?
+801|Kislev|Tamed Bear|4|2|tackle,cheat|TRAINED (If a Bear Trainer is present at this matchup, this player gains the PASS skill... icon shown ring) SAVAGE.|?
+802|Kislev|Kislev Acrobat|2|1|pass|DODGE.|?
+803|Kislev|Kislev Blitzer|3|1|tackle|STRIP BALL (Instead of using TACKLE, you may place the ball at midfield.)|?
+804|Imperial|Bodyguard|3|1|tackle|Response: When this player successfully tackles an opposing player, you may assign a Banner of Strength token at this matchup. INTERCEPTION (If an opposing player would become the ball carrier, roll a die: on TACKLE face, this player becomes the ball carrier instead.) Downed icon: banner(Strength?)|?
+805|Imperial|Bodyguard|3|1|tackle|(same as 804, other art)|?
+806|Imperial|Ogre|4|2|tackle,cheat|THROW TEAM-MATE (When played, you may move 1 of your players from this matchup to a different matchup. If the moved player was the ball carrier, give the ball to any of your players at this matchup.)|?
+807|Imperial|Lineman Noble|1|0||GUARD.|?
+808|Imperial|Imperial Thrower|2|1|pass|Response: When this player would become the ball carrier, you may assign a Banner of Prestige token at this matchup. DUMP-OFF.|?
+809|Imperial|Blitzer Noble|2|1|sprint,tackle|NERVES OF STEEL (While this player is the ball carrier, his Star Power is increased by one.)|?
+810|BlackOrcs|Goblin Bruiser|1|0||SPREE (When played, reveal the top card of your Team deck. If the revealed player has a standing Star Power of 2 or less, commit him to this matchup and immediately resolve his skills. Otherwise, discard the revealed card and this player gains CHEAT.)|?
+811|BlackOrcs|Goblin Bruiser Runner|1|0|pass|When you commit this player to a matchup: Assign a Chomp! token (PASS icon) to this matchup. STUNTY.|?
+812|BlackOrcs|Trained Troll|4|2|tackle,cheat|When you commit this player to a matchup: Assign a Chomp! token (SPRINT icon) to this matchup.|?
+813|BlackOrcs|Black Orc Blitzer|3|2|tackle|When you commit this player to a matchup: Assign a Chomp! token (TACKLE icon) to this matchup.|?
+599|FFS|Sussure|3|2|tackle|PREHENSILE ARM (When this player successfully tackles an opposing player, he gains PASS PASS.) Downed icon: pass.|?
+600|FFS|Duke Luthor Von Hawkfire|3|1|sprint|Response: When an opposing player successfully tackles this player, you may apply the dice result to a friendly player at this matchup instead. Downed icon: regen.|?
+601|FFS|Bellow Thunderslam|4|2|tackle|THWACK (When this player successfully tackles an opponent, the opponent cannot use downed skills.)|?
+602|FFS|Dorjak Sureclaw|3|0|sprint,cheat|Response: If this player becomes downed from a tackle attempt, you may discard a team upgrade card in your possession to draw another one instead. Downed icon: tackle.|?
+603|FFS|Gobbler Grimlich|2|0|cheat|Response: When a player is committed to this matchup, you may down this player and the committed player.|?
+604|FFS|Inextinguishable Cain|4|2|tackle|Response: If this player fails a tackle attempt, you may choose to down him to gain TACKLE, using his standing Power, before using his downed skills. Downed icon: regen.|?
+605|FFS|Bryce 'the slice' Cambuel|4|1|tackle,tackle,cheat|flavor text only. Downed icons: cheat, tackle.|?
+606|FFS|Tommy Nokker|3|1|pass,pass|DODGE. Downed icon: regen.|?
+607|FFS|Gretchen Wächter|3|2|pass,sprint|Response: If this player would become the ball carrier, you may move the ball to a friendly standing player at any matchup.|?
+608|FFS|Ivan Deathsroud|4|3|tackle|Response: As long as this player is standing, friendly players gain REGEN(bones icon). Downed icon: regen.|?
+609|FFS|Lewdgrip Whiparm|3|2|tackle,tackle|PREHENSILE ARM (gains PASS PASS). (Tzeentch/Chaos art)|?
+610|FFS|Withergrasp Doubledrool|3|1|pass,sprint|SPRAWLING ARM (As long as this player is the last player committed to this matchup, opposing players cannot use the PASS skill.) Downed icon: regen.|?
+611|FFS|Zirrexelekakazax|4|1|tackle,cheat,pass,sprint|flavor text only. Downed icons: regen, foul.|?
+612|FFS|Rux Eagleye|3|2|tackle,pass,sprint|(no text)|?
+613|FFS|Bilerot Vomitflesh|5|2|tackle|DIRTY PLAYER (gain FAN flag).|?
+614|FFS|Basher|4|1|tackle|THROW TEAM-MATE (When played, you may move 1 of your players from this matchup to a different matchup. If the moved player was the ball carrier, give the ball to any of your players at this matchup.) Downed icons: regen,regen.|?
+615|FFS|Madbull Chainspleen|5|2|cheat,tackle,tackle|MORG 'N THORG (When this player is committed to a matchup, no other manager can commit a copy of Morg'N Thorg or a player with Morg'N Thorg ability to that same matchup.)|?
+616|FFS|Freebooter Runner|3|1|pass,sprint|DODGE. FREEBOOTER (After drafting this player, return 1 player from your roster to the game box. Then shuffle your roster to create a new Team deck.)|?
+617|FFS|Freebooter Blitzer|3|1|tackle,cheat|FRENZY. FREEBOOTER.|?
+618|FFS|Freebooter Thrower|2|1|pass,pass|SURE HANDS. FREEBOOTER.|?
+619|FFS|Freebooter Lineman|3|2||GUARD. FREEBOOTER.|?
+635|CABAL|Urskovian Growler|5|1|tackle|SAVAGE (This player must use his Tackle skill if there are any opposing players.) Downed icon: regen.|?
+636|CABAL|Gregor Meissen|3|1|tackle,cheat,foul|Response: When attempting a tackle, this player ignores X (blank-X die face).|?
+637|CABAL|Boris Chernitsev|3|2|pass,sprint,sprint|When you commit this player to a matchup: Gain PASS(ring) if 1 of your other players with at least 4 Star Power is committed to the same matchup.|?
+638|CABAL|Konstantin Fyodorov|4|1|tackle|DIRTY PLAYER (gain FAN flag).|?
+639|CABAL|Spider Smith|1|3|(none up)|INTERCEPTION (roll a die: on TACKLE face this player becomes the ball carrier instead). Downed icons: pass,tackle.|?
+640|CABAL|Ulrik Wuulfson|3|1|sprint,tackle|When you commit this player to a matchup: You may move an opposing player with 2 or less Star Power to another matchup. SAVAGE.|?
+641|CABAL|Gurk Cloud-Scraper|4|0|tackle,cheat|Response: When this player is downed, roll 1 die for each standing player at this matchup. On X face, that player becomes downed. ("Timbeeeeer!")|?
+642|CABAL|Icepelt Hammerblow|5|2|tackle|FRIGHTENING. SAVAGE.|?
+643|CABAL|Wolfhowl Blacscar|3|1|pass,pass|Response: When this player becomes the ball carrier, down a standing opposing player at this matchup. Then roll a die: On TACKLE face the downed player becomes the ball carrier, otherwise place the ball at midfield.|?
+644|CABAL|Fang|3|1|tackle,pass,sprint,cheat|FRANTIC.|?
+645|CABAL|Highelm Lyrpadre|3|2|pass|DODGE. Response: as long as this player is standing, each teammate gains REGEN as his first downed skill. (Elfheim Eagles veteran; FAN flag on card)|?
+646|CABAL|Dolfar Longstride|4|?|tackle,sprint,sprint|(no text; Elfheim Eagles veteran; FAN flag on card)|?
+647|CABAL|Luarn Proudbow|4|1|tackle,cheat|DAUNTLESS. (Elfheim Eagles veteran, FAN flag)|?
+648|CABAL|Elselil Wisewind|3|1|pass,sprint|INTERCEPTION. (Elfheim Eagles veteran, FAN flag)|?
+649|CABAL|Ibrahim Audebor|3|1|tackle,sprint|IMPOSING (Only players with 3 Star Power or more can be committed to this matchup.) (Elfheim Eagles veteran, FAN flag)|?
+650|CABAL|Bob Bifford|5|2|pass,tackle|MORG 'N THORG. Downed icon: cheat.|?
+651|CABAL|Galrond Goldleaf|3|1|tackle|GUARD. Response: Each time this player successfully attempts REGEN(bones) he gains FOUL... (fan-hand icon). Downed icons: regen, cheat.|?
+652|CABAL|Freebooter Runner|3|1|pass,sprint|DODGE. FREEBOOTER.|?
+653|CABAL|Freebooter Lineman|3|2||GUARD. FREEBOOTER.|?
+654|CABAL|Freebooter Thrower|2|1|pass,pass|SURE HANDS. FREEBOOTER.|?
+655|CABAL|Freebooter Blitzer|3|1|tackle,cheat|FRENZY. FREEBOOTER.|?
+668|WOA|Slugglutton Deathspike|3|2|cheat,tackle|(no text) Downed icon: tackle.|?
+669|WOA|Scyla Anfingrimm|5|1|tackle|FRENZY. Response: When this player makes a successful tackle while being downed he may immediately use the REGEN skill.|?
+670|WOA|Crimson Death|3|1|cheat,tackle|When you commit this player to a matchup: One of your other players committed to the same matchup may immediately use the TACKLE skill.|?
+671|WOA|Galmen Goreblade|3|1|cheat,tackle,tackle|(no text)|?
+672|WOA|Wormhole Greyscar|4|2|tackle,sprint|Response: When this player successfully tackles an opposing player, one of your other players with less Star Power committed to the same matchup may immediately use the TACKLE skill.|?
+673|WOA|Dieter Hammerlash|4|1|cheat,tackle|HATRED (When attempting a tackle, this player must target a downed opposing player at the matchup, if able.) Downed icon: sprint.|?
+674|WOA|Tuern Redvenom|3|1|pass,cheat,tackle|POISON (Instead of Tackling, this player can put a -1 Star Power token on a player of his choice at this matchup.) Downed icon: sprint.|?
+675|WOA|Vhnn Qlss Zzchhtrr|3|1|pass,tackle,sprint|POISON.|?
+676|WOA|Ugroth Bolgrot|4|1|tackle|THROW TEAM-MATE. LONER (While this player is the only one of your players committed to this matchup, increase his Star Power by 1.)|?
+677|WOA|Dirty Dan|2|1|cheat|When you commit this player to a matchup: an opposing player of your choice with the same or less Star Power becomes downed.|?
+678|WOA|Mocoso|1|0|foul,tackle,tackle,tackle|DAUNTLESS. DIRTY PLAYER (gain FAN flag).|?
+679|WOA|M'Grash K'Thragsh|4|2|tackle|(no text) Downed icon: tackle.|?
+680|WOA|Brick Far'th & Grotty|4|2|tackle,pass|Response: The first time this player becomes downed because of a tackle, he becomes standing and gains a -1 Star Power token. Response: When you perform a Hurl Snotling at this matchup, you may reroll the dice.|?
+681|WOA|M'Gorg Gn'Throg|5|2|tackle,tackle|Response: When this player attempts to tackle an opposing player whose Star Power is lower than this player's Star Power, lose FAN FAN (2 fan flags).|?
+682|WOA|Bertha Bigfist|4|1|tackle,sprint|(no text) Downed icon: regen.|?
+683|WOA|Alceste "Poison" Kneth|3|1|cheat,tackle|POISON. Downed icon: sprint.|?
+684|WOA|Thrud the Barbarian|5|2|tackle,pass|MORG 'N THORG. Downed icon: tackle.|?
+685|WOA|Freebooter Lineman|3|2||GUARD. FREEBOOTER.|?
+686|WOA|Freebooter Thrower|2|1|pass,pass|SURE HANDS. FREEBOOTER.|?
+687|WOA|Freebooter Blitzer|3|1|tackle,cheat|FRENZY. FREEBOOTER.|?
+688|WOA|Freebooter Runner|3|1|pass,sprint|DODGE. FREEBOOTER.|?
+708|ALL|Myrina d'Antione|0|0||When you commit this player to a matchup: You may choose to down an opposing standing player.|?
+709|ALL|Karla Von Kill|3|2|pass|When you commit this player to a matchup: You may exhaust a team upgrade belonging to the opposing team at this matchup.|?
+710|ALL|Lucky Luc|4|0|tackle,cheat|SAVAGE. Scoreboard phase: Before revealing cheat tokens, this player may gain a -1 Star Power token to be moved to another matchup. Any tokens on him must be moved with him. If he is carrying the ball, it is dropped at midfield before he moves.|?
+711|ALL|Zara The Slayer|5|1|tackle|When you commit this player to a matchup: You may rotate that matchup 180 degrees.|?
+712|ALL|Roxanna Darknail|3|1|pass,pass/tackle,cheat|NERVES OF STEEL (While this player is the ball carrier, her Star Power is increased by 1.)|?
+713|ALL|Kemath la Rétive|2|4|(none)|When this player is committed to a matchup: If you already have a player committed to this matchup, you can commit her for the opposing side.|?
+714|ALL|Willow Rosebark|5|2|cheat,tackle,sprint|MORG 'N THORG.|?
+715|ALL|Freebooter Blitzer|3|1|tackle,cheat|FRENZY. FREEBOOTER.|?
+716|ALL|Freebooter Thrower|2|1|pass,pass|SURE HANDS. FREEBOOTER.|?
+717|ALL|Freebooter Lineman|3|2||GUARD. FREEBOOTER.|?
+718|ALL|Freebooter Runner|3|1|pass,sprint|DODGE. FREEBOOTER.|?
+719|ALL|Quetzal Leap|4|2|pass,sprint|SURE HANDS.|?
+720|ALL|Tecciztec|4|2|tackle,sprint|JUGGERNAUT.|?
+721|ALL|Inxi-Huinxi|2|1|pass,sprint|Response: If this player is the first one committed to a matchup, put a new ball on him when he comes into play.|?
+722|ALL|Lottabottol|3|1|pass|GUARD. DIVE. Downed icons: pass,pass,cheat.|?
+723|ALL|Zolcath The Zoat|4|2|tackle,pass|Response: During a tackle attempt, if this player obtains a result of 2 TACKLE faces, the target player instantly becomes injured.|?
+724|ALL|Sokitoomi|4|1|cheat|IMPOSING (Only players with 3 Star Power or more can be committed to this matchup.)|?
+725|ALL|Hemlock|4|1|tackle|PREHENSILE TAIL (When this player successfully tackles an opposing ball carrier, you may put the ball on this player.) Downed icon: regen.|?
+726|ALL|Yukanadoozat|3|2|cheat,sprint|Response: When 1 of your players committed to this matchup becomes injured, this player gains 1 Star Power. Downed icon: pass.|?
+727|ALL|Slibili|5|2|tackle|Response: During a tackle attempt, if this player rolls 2 TACKLE faces, the target player becomes injured.|?
+728|ALL|Katchmi'ifyukan|2|1|pass,pass|Response: When this player is the ball carrier, his Star Power is increased by 2. Downed icon: sprint.|?
+734|AFI|Freebooter Blitzer|3|1|tackle,cheat|FRENZY. FREEBOOTER.|?
+735|AFI|Freebooter Thrower|2|1|pass,pass|SURE HANDS. FREEBOOTER.|?
+736|AFI|Freebooter Lineman|3|2||GUARD. FREEBOOTER.|?
+737|AFI|Gloriel Summerbloom|3|1|pass,pass,sprint|Scoreboard Phase: If this player is the ball carrier, gain FAN flag. Downed icon: pass.|?
+738|AFI|Jeremiah Kool|5|2|cheat,tackle|MORG 'N THORG. Downed icon: sprint.|?
+739|AFI|Freebooter Runner|3|1|pass,sprint|DODGE. FREEBOOTER.|?
+740|AFI|Pierrot Rainforest|3|1|sprint,sprint|Response: When this player is targeted by a tackle attempt, you may force the opposing player to reroll any number of dice once. Downed icon: foul.|?
+741|AFI|Soaren Hightower|3|2|pass,pass|Response: If this player drops the ball, you may move the ball to a friendly player at this matchup.|?
+742|AFI|The Swift Brothers|4|1|pass/sprint|Response: The first time this player becomes downed because of a tackle, he becomes standing and gains a -1 Star Power token.|?
+743|AFI|Prince Moranion|4|1|tackle,sprint|Response: If this player becomes downed after an opponent's tackle, the opponent also becomes downed. The opponent can not use its downed skills.|?
+744|AFI|Bo Gallanté|3|1|pass|When you commit this player to a matchup: For each downed friendly player at this player's matchup, roll a die. On an X result, the player becomes standing.|?
+745|AFI|Grak & Crumbleberry|4|1|tackle,cheat|When you commit this player to a matchup: For every downed friendly player roll one die. On an X, the friendly player stands up. (Halflings keyword art)|?
+746|AFI|Rumbelow Sheepskin|4|2|tackle|IMMOBILIZE (Players at this matchup cannot use the PASS skill.)|?
+747|AFI|Cindy Piewhistle|3|1|tackle,pass|When you commit this player to a matchup: You may assign 1 Food token to 2 teammates at this matchup.|?
+748|AFI|Treestump Littlewood|3|3|tackle,pass|When you commit this player to a matchup: Gain FAN flag.|?
+749|AFI|Puggy Baconbreath|3|1|cheat,pass|SPREE (reveal top card of Team deck; if standing Star Power 2 or less commit him and resolve skills; else discard and this player gains CHEAT). Downed icon: sprint.|?
+750|AFI|Joshua le Grand|4|2|tackle,foul|Response: When this player successfully tackles an opposing player, this player gains CHEAT.|?
+751|AFI|Jules de Bergerac|5|2|tackle,pass|RUGBY PLAYER (This player can only tackle the ball carrier.) HONOURABLE MAN.|?
+752|AFI|"Big" Gunn Schonn|4|1|tackle,tackle|DAUNTLESS. HONOURABLE MAN.|?
+753|AFI|Heinrich von Duisgart|4|2|tackle|Scoreboard Phase: After revealing the cheat tokens, you may choose and discard one of them. HONOURABLE MAN.|?
+754|AFI|Charles de Bourbon|3|1|tackle|CAPTAIN (This player gains 1 Star Power per friendly player committed to the same matchup with the PASS skill.) HONOURABLE MAN.|?
+755|TDC|Wilhelm Chaney|3|2|sprint,sprint,pass|DODGE. SURE HANDS. Downed icon: regen.|?
+756|TDC|Frank n'Stein|5|2|cheat,tackle|MORG 'N THORG. Downed icon: regen.|?
+757|TDC|Freebooter Runner|3|1|pass,sprint|DODGE. FREEBOOTER.|?
+758|TDC|Freebooter Thrower|2|1|pass,pass|SURE HANDS. FREEBOOTER.|?
+759|TDC|Freebooter Lineman|3|2||GUARD. FREEBOOTER.|?
+760|TDC|Freebooter Blitzer|3|1|tackle,cheat|FRENZY. FREEBOOTER.|?
+761|TDC|Slarga Foulstrike|3|2|pass,cheat|flavor only ("this moon is giving him some wings"). Downed icons: sprint,sprint (Moon/Necro keyword).|?
+762|TDC|Helmut Wulf|4|1|tackle,sprint|FRENZY.|?
+763|TDC|'Rotten' Rick Bupkeis|2|0|foul,pass,cheat|flavor only. Downed icon: regen.|?
+764|TDC|G'Ral Blodschüker|3|1|pass,sprint|LONER (While this player is the only 1 of your players committed to this matchup, increase his Star Power by 1.) Downed icons: regen,regen.|?
+765|TDC|Bob 'the Brain' Grimman|5|2|tackle|flavor only. Downed icons: regen,regen.|?
+766|TDC|Split Tendoncutter|3|1|pass,sprint,sprint|SURE HANDS. Downed icon: foul.|?
+767|TDC|Glart Lavollée|3|1|tackle|JUGGERNAUT. LONER. Response: If this player successfully tackles the ball carrier, he becomes the ball carrier.|?
+768|TDC|Grograt Crunchskull|4|2|tackle,cheat,cheat|LONER.|?
+769|TDC|Gimi Gimi Gimi|2|0|pass,pass,pass|DODGE (...force the opposing manager to reroll all tackle dice once). Downed icon: pass.|?
+770|TDC|Rasta Tailspike|3|1|pass,cheat,cheat|SURE HANDS. Downed icon: pass.|?
+771|TDC|Ramtut III|5|3|tackle,PHARAOH|flavor only (Champions of Death). Downed 3.|?
+772|TDC|Ithaca Benoin|3|1|pass|flavor only. Downed icon: regen.|?
+773|TDC|Sinnedbad|3|2|tackle,cheat|Response: If this player successfully tackles, the target player is injured.|?
+774|TDC|Akhemenses|2|0|pass,pass|Response: When this player is downed, place the top card of your deck at this matchup (standing, without resolving abilities). If Akhemenses was the ball carrier before being downed, place the ball on the new player.|?
+775|TDC|Setekh|4|2|tackle|LONER. Downed icons: tackle, regen.|?
+814|NAF|Blurb|5|0|tackle,cheat,cheat|When you commit this player to a matchup: This player must use his tackle skill. If he misses his tackle attempt, this player and the targeted player are injured.|?
+815|NAF|Spikey Norman|2|1|cheat,cheat,cheat|Response: This player cannot be eliminated by the corrupt referee. Downed icon: cheat.|?
+816|NAF|Madcap Miggz|3|1|pass,pass|DUMP-OFF. Downed icon: foul.|?
+817|NAF|Yeeha Ya|3|2|pass,pass|DIVE (roll 1 die. On TACKLE face, this player gains SPRINT.) Downed icon: cheat.|?
+818|NAF|Fuggit and Biter|4|2|tackle|When you commit this player to a matchup: This player may choose to injure a friendly player committed to the same matchup to increase his Star Power by 2 and gain CHEAT.|?
+819|NAF|Orgruga Kneecapper|5|-|tackle|JUGGERNAUT. flavor. (Imperial banner/eagle symbols; downed power not legible: re-check)|?
+820|NAF|Jorge Bergen|3|1|cheat,foul,tackle|POISON (Instead of Tackling, this player can put a -1 Star Power token on a player of his choice at this matchup.)|?
+821|NAF|Maria Schergen|3|1|cheat,pass|DUMP-OFF. Downed icon: sprint.|?
+822|NAF|Piotr Reikgürden|3|1|pass,pass,sprint|STAND FIRM (While this player is the ball carrier, opposing players cannot tackle him.)|?
+823|NAF|Lietpold Hegunden|4|1|pass,tackle|NERVES OF STEEL (While ball carrier, his Star Power +1.)|?
+824|NAF|Grunk H'Thon|5|2|tackle|flavor only. Downed icon: tackle.|?
+825|NAF|Black Gobbo|3|1|cheat,sprint,tackle|STUNTY. Downed icon: cheat.|?
+826|NAF|Kastagn' (the Doover)|3|1|cheat,tackle,tackle|FRENZY.|?
+827|NAF|Snotling Pump Wagon|4|0|tackle,tackle,tackle|Response: After this player successfully tackles an opposing player, assign 1 cheating token to this player. Downed icon: cheat.|?
+828|NAF|Greaser Geargrinder|4|2|tackle,cheat|TRAMPLE (When this player successfully tackles an opposing player, he may attempt another tackle against the same player. Both players use their downed Star Power.)|?
+829|NAF|Freebooter Blitzer|3|1|tackle,cheat|FRENZY. FREEBOOTER.|?
+830|NAF|Freebooter Thrower|2|1|pass,pass|SURE HANDS. FREEBOOTER.|?
+831|NAF|Freebooter Runner|3|1|pass,sprint|DODGE. FREEBOOTER.|?
+832|NAF|Freebooter Lineman|3|2||GUARD. FREEBOOTER.|?
+833|NAF|Big'head Phlegmface|3|1|tackle,pass|PILING ON (Each time you roll 2 TACKLE faces during this player's tackle attempt, this player may attempt another tackle against a different opposing player.) Downed icon: cheat.|?
+834|NAF|Ugroth Tranchegrot|5|2|tackle,tackle|MORG 'N THORG. Downed icon: cheat.|?

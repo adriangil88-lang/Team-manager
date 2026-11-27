@@ -1,0 +1,25 @@
+# id|name|winner|runner-up|lose   (F fan, S star, T team upg, U staff upg(bronze spiky), K contract(crystal), B=crossed-bones icon, X=skull icon, "/" = choice)
+847|Bugman's XXXXXX Cup|(U+T)/(U+S) + 5F|3F|U
+848|Kislev Tournament|(3F)/K + 3F|T+2F|F
+849|ABC Cup|(3F)/K + K/(3F)|K/(3F)|2F
+850|Badland's League|B+B+4F|B+2F|B
+851|Sylvania Night-time League|X+B+B+5F|B+2F|X
+852|World's Edge Superleague|X+U+X+4F|X+2F|U
+853|Norsca Challenge Cup|S+S+5F|U+U+2F|U
+854|Thimble Cup League Tournament|U+T+S+5F|U+T+2F|U
+855|Orcidas, Team of Year|S+S+S+S+4F|S+S+2F|S
+856|The Spike! Magazine Trophy|S+S+S+5F|S+S+2F|S
+857|The Chaos Cup|U+U+U+5F|U+U+2F|U
+858|The Far Albion Tournament|3F+K + (T)/(S)/(U)|2F+K|K
+859|Goblin Tribal Leeg|S+U+F+T|3F|S
+860|The Dungeonbowl|T+T+5F|T+2F|T
+861|The Blood Bowl|7F (4 top + 3)|4F|2F
+862|Tilee Tournament|U+U+T+4F|U+U+2F|U
+863|Elven Lucky Stone Price|S+S+T+5F|S+3F|S+T
+864|Lustrian Superleague|U+U+U+T+4F|U+U+2F|U
+865|Elven Tournament|S+S+T+4F|S+2F|S
+866|Tournament of Pain|S+S+F+4F (5F row)|4F|none
+867|Frontier Principalities League|X(skull)+T+U+4F|U+U+T+F|U
+868|Da Challenj'|U+T+U+T+4F|4F|2F
+869|King's Cup|U+S+T+3F|U+S+2F|T
+870|Elven Kingdom League|(T)/(S+S)+5F|T+2F|U

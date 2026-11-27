@@ -1,0 +1,123 @@
+# id|team|name|text  (F=fan flag icon xN)  — transcrito de la imagen
+382|khemri|Offering|Scoreboard phase: If you win a matchup in which the Tomb Prince is engaged, you may remove this "Offering" card from play to win your opponent's matchup bonus in his place. You cannot use this card for a tournament.
+383|khemri|Hate of the living|Response: When the Tomb Prince successfully tackles an opposing player, gain FF.
+384|khemri|Eternal Soul|Response: When a friendly player becomes injured, you may look for Tomb Prince in your discard pile and put it on top of your Team Deck.
+385|khemri|Risky Bet|Response: When the Tomb Prince is the first player committed to a matchup, gain FFF.
+386|khemri|Invocation|Matchup action: Discard 2 friendly players committed to the same matchup: commit the Tomb Prince from your Team Deck or your discard pile. Then shuffle your Team Deck.
+387|khemri|Revenge|Scoreboard phase: If you lose a matchup where the Tomb Prince is committed, put the Tomb Prince on top of your Team Deck.
+388|slaanesh|The Pleasure of Defeat|Scoreboard Phase: Gain FF for each matchup you lose.
+389|slaanesh|Enrapturess Cacophonous Melody|Response: Exhaust this card to cancel 1 Matchup action about to be resolved by a player committed by an opposing manager.
+390|slaanesh|All-in|Matchup Action: When you commit your first player to a matchup, exhaust this card to add FFF to the central payout. You cannot use this card for a tournament.
+391|slaanesh|Feint|Matchup Action: Exhaust this card to down one of your standing players. After applying his downed skills, stand up one of your other downed players at this same matchup.
+392|slaanesh|The Call of Pleasure|Matchup Action: Exhaust this card to place an additionnal Seduce token on any player.
+393|slaanesh|Mimicry|Response: Exhaust this card after an opponent resolves a Matchup Action card. Resolve the same Matchup Action as if you had played it.
+394|bretonnian|Honorable Victory|Scoreboard Phase: Gain F for each won matchup where no opponent is downed.
+395|bretonnian|Accolade|Matchup Action: Exhaust this card to discard a player from your hand. Then reveal cards from the top of your deck until you get a player with more than 3 Star Power. Put it in your hand and shuffle all revealed players in your deck.
+396|bretonnian|At Her Majesty's pleasure|Response: When one of your players attempts to tackle an opposing player whose Star Power is higher than this player's Star Power, exhaust this card to roll only one die and apply the result.
+397|bretonnian|Chivalry|Matchup Action: Exhaust this card, one of your standing players becomes downed and one of your downed players at the same matchup becomes standing.
+398|bretonnian|For the Lady of the Lake|Response: When one of your players successfully tackles an opposing player, you may exhaust this card. Do not apply the tackle result, and gain FFF.
+399|bretonnian|Defense of Steel|Scoreboard Phase: Gain FF for each matchup where none of your players are downed.
+# Moon notation: [N]=Mannslieb (crescent icon, light bg); [M]=Morrslieb (white circle icon, black bg)
+400|necro|Hidden Power|Response: Exhaust this card to allow player committed this matchup to use: [N]=TACKLE icon; [M]=PASS icon.
+401|necro|Drain|End of Game: according to the Moon Phase: [N] The Manager of your choice loses FFF. [M] Gain FFFF. If the Moon card is removed from the game, gain FFFFFF.
+402|necro|Dominant Moon|Response: When Moon card should change phase, exhaust this card. Moon Phase does not change.
+403|necro|Changing Moon|Matchup action: Exhaust this card to flip the Moon card.
+404|necro|Difference|Scoreboard phase: You may exhaust this card to gain: [N] The player of your choice decreases his Power by 1. [M] The player of your choice increases his Power by 1.
+405|necro|Destructive Eclipse|Matchup action: Remove the Moon Phase and this card from the game. Discard a highlight of your choice with all its players.
+# Warpstone notation: W<n>=hexagon icon with number n (n fragments); WX=hexagon with X (any amount, >=1 produced); SKULL=cheat token icon
+406|underworld|Corrupted by Warpstone|Response: Each Star Player produces W2.
+407|underworld|It's Shiny Everywhere!|Scoreboard Phase: If you have at least W5 or more in one matchup, gain FF.
+408|underworld|Strong like a Stone|Response: When a player producing WX becomes downed, you may exhaust this card: Resolve the player downed abilities then make the player standing again.
+409|underworld|Energizing Warpstone|Response: Exhaust this card to assign SKULL(cheat token) to all your players committed at a matchup with W5 or more.
+410|underworld|Shining Ball !|Response: As long as one of your players is the ball carrier at a matchup, WX total is increased by 1 at this matchup.
+411|underworld|Greedy and Corrupt|Maintenance Phase: Instead of taking the sixth player from your team deck, you can choose a player from your discard pile producing WX to add to your hand.
+412|lizard|Best Thrower|Scoreboard Phase: On each matchup where one of your players has the ball, gain 1 Star Power.
+413|lizard|Protect the Quarterback dude !|Response: When one of your players attempts a tackle, if your team has the ball, your player gains 1 Star Power for this tackle.
+414|lizard|Fairplay|Scoreboard Phase: When you lose a matchup by at least 3 Star Power, gain F.
+415|lizard|Forked Tail|Response: When one of your players becomes downed, if an opposing player of the same matchup is the ball carrier, roll a die: On SPLAT(tackle die splat face), one of your players of your choice becomes the ball carrier.
+416|lizard|Blind Sprint|Maintenance Phase: When you Refresh Cards, draw 1 additional card and then discard 1 card.
+417|lizard|Turnover|Response: When you place the ball on one of your players, exhaust this card to SPRINT(use Sprint icon).
+418|halflings|Well Fed|Scoreboard phase: Gain 2 Star Power at every matchup where all of your players have a Food token.
+419|halflings|Food Sharing|Matchup action: Exhaust this card to take a Food token off one of your players and assign it to a friendly player at the same matchup.
+420|halflings|5 o'clock Tea|Matchup action: Exhaust this card to replace a Food token with another, randomly chosen.
+421|halflings|Size isn't Everything|Response: When one of your players successfully tackles an opposing player with higher Star Power, gain FF.
+422|halflings|Foodie|Response: When one of your downed players gains a Food token, gain F.
+423|halflings|Starved to Death|Matchup action: Exhaust this card to discard a Food token (without negative value) on one of your players. One of your downed players at the same matchup becomes standing.
+424|renegade|A perfect Plan|Scoreboard phase: If you win a matchup with a single player on your side, gain FFF.
+425|renegade|Let's fix this !|Matchup action: Exhaust this card to place a cheat token on one of your players in each matchup where your total visible star power is less than your opponent's.
+426|renegade|Too many Players !|Matchup action: Exhaust this card to draw the top card from your deck and place this player at a matchup, resolve his skills and abilities then place him in the discard pile. If this player has the ball when he is removed from the matchup then place the ball at midfield. Ignore his cheat tokens.
+427|renegade|Unbridled Ambition|Response: If a player without any friendly players at his matchup would become downed, exhaust this card: He stays standing and gains a cheat token.
+428|renegade|Recruiting Agent|Scoreboard phase: Each time you recruit Star Players, you may draw 1 additional card before deciding which Star Player to draft.
+429|renegade|Creeping Discord|End of game: Gain FF. Response: Opposing players cannot use the Guard ability in matchups where you have at least one standing player.
+430|highelves|Sneaky|Scoreboard phase: Gain 1 Star Power on matchups where you have more Cheat tokens than your opponent.
+431|highelves|Corruption|Matchup action: Exhaust this card: Move a ball from one of your players to an opposing player at the same matchup. Gain FFF.
+432|highelves|Saver|Scoreboard phase: When you win a matchup with fewer players than your opponent, gain FF.
+433|highelves|Simulation|Matchup action: Exhaust this card. Down one of your players to gain FF. Assign one Cheat token to this player.
+434|highelves|Diplomacy|Matchup action: Exhaust this card. Stand up one opposing player at any matchup. Stand up one of your players at any matchup.
+435|highelves|Hidden Potion|Response: When your player would be injured, exhaust this card. This player stays at the matchup, becomes standing, and takes a Cheat token instead of being injured.
+436|squigg|Voracious|Response: After a Cheat token has been assigned to a Squig, exhaust this card. Remove the Cheat token to increase his Star Power by 1.
+437|squigg|Though Guy|Scoreboard phase: Gain 1 Star Power in every matchup where you have a standing Edible Goblin.
+438|squigg|Fry Menu|Matchup action: When an Edible Goblin is down, you may exhaust that card. One of your Squigs in this match Ingests this player. Place the ingested player under this player.
+439|squigg|Come here!|Maintenance Phase: If you don't have any Edible Goblin in your hand, exhaust this card. Discard your hand and draw another.
+440|squigg|Cook a Gob'|Matchup action: If you have 3 or more Edible Goblins in your hand, you may exhaust this card. Discard these Edible Goblins to draw that many cards.
+441|squigg|Eat the ball|Matchup action: Exhaust this card to remove the ball from a matchup where at least one Squig is committed. Gain F.
+442|slann|Magic Ball|Scoreboard phase: Choose a matchup. Before determining the winner, replace the ball by a randomly drawn Enchanted ball and immediately resolve its effect.
+443|slann|Pressuring Opponent|Response: When an opposing player becomes the ball carrier in a game where you have committed players, exhaust this card to gain SPRINT.
+444|slann|Game Origins|Scoreboard phase: Gain F per matchup where the ball carrier is in your team.
+445|slann|Induced Diving|Response: After a failed Dive attempt, exhaust this card. The Dive succeeds instead.
+446|slann|Backflip|Response: After resolving the SPRINT skill, exhaust this card. Discard the drawn card and draw another.
+447|slann|Olders Power|Maintenance Phase: Shuffle your discard pile. You may choose to draw your first card from the visible top of the discard pile instead of your team deck.
+448|ethereal|Kiss of Death|Response: When one of your players becomes injured, exhaust this card. Put the player back in your hand. Then, discard any card.
+449|ethereal|Possession|Matchup Action: When you have exactly 3 cards in hand, exhaust this card. Move a player with the Frozen Phantom team logo under an enemy player to a matchup where you have no other player. During Scoreboard phase, if the coach of the possessed player wins the game, you steal his team zone payout from him.
+450|ethereal|Wake|Scoreboard phase: If there is at least one matchup where you have exactly one player with the Frozen Phantom team logo, gain FF.
+451|ethereal|Rest in Peace|Matchup Action: When one of your players becomes downed, exhaust this card. Move the downed player to a matchup of your choice. Don't resolve its downed skills.
+452|ethereal|Encounter in Another World|Matchup Action: Exhaust this card after committing your first player to a matchup. Rotate the matchup card 180 degrees.
+453|ethereal|Incantation|Maintenance Phase: After replenishing your hand, you may discard a player and draw a card from your discard at random.
+454|norse|Norsca Reputation|Response: After one of your players injures an opposing player, exhaust this card to gain SPRINT.
+455|norse|Howling Pack|Scoreboard phase: If you have 2 or more Savage players in a matchup score F.
+456|norse|Burst the Ball|Matchup action: After successfully tackling an opposing ball carrier exhaust this card and remove the ball from the matchup.
+457|norse|Hidden Axe|Response: After an opposing player successfully tackles one of your players, exhaust this card to place a cheat token on your player.
+458|norse|Wild Agility|Response: After successfully tackling a standing opponent, exhaust this card to roll a die. If you roll a SPLAT, the player who performed the tackle becomes the ball carrier (even if the target of the tackle was not the ball carrier.)
+459|norse|Pack Hunting|Matchup action: Exhaust this card for 1 of your Savage player to have +2 Star Power for 1 tackle attempt if there is another Savage players present at the matchup.
+460|kislev|Acrobatics|Response: Exhaust this card after a tackle against one of your players, you may force the opposing player to reroll all tackle dice once.
+461|kislev|Clown Gig|Response: When one of your players is not downed when targeted by a tackle attempt, gain F.
+462|kislev|Long Legs|Matchup action: Exhaust this card to move a committed player to another matchup where one of your players is already committed.
+463|kislev|Unicycle|Matchup action: Exhaust this card to exchange a player in your hand with a Kislev player in the discard pile.
+464|kislev|Wild Beasts Show|Scoreboard Phase: Gain FF for each matchup where a Savage player is carrying the ball.
+465|kislev|School of Circus Arts|Game End: For each Star Player on your roster from the Kislev Circus or the Norse team gain FF.
+466|khorne|Mark of Khorne|Response: When one of your players injures an opposing player, gain FF.
+467|khorne|Berserker|Matchup action: Exhaust this card. A player you committed this round may immediately use the TACKLE skill with 1 extra Star Power for the attempt.
+468|khorne|Flawless Victory|Scoreboard phase: Gain FFF for each matchup you win where all of the opponent's players are downed.
+469|khorne|God of Blood|Scoreboard phase: For each matchup where each opponent has more downed players than you, your team gains 1 Star Power.
+470|khorne|Khorne's Most Devout|Response: When one of your players becomes downed, exhaust this card. This player may immediately use the TACKLE skill.
+471|khorne|Lethal Rage|Matchup action: Exhaust this card. One of your downed players may immediately use the TACKLE skill.
+472|ogre|Stunty Snotling|Matchup action: Exhaust this card to stand up a downed non-star player Snotling and play him as if he was just committed to this matchup.
+473|ogre|Sponge|Matchup action: Down a non-star player Ogre and remove all tokens from all players at this matchup.
+474|ogre|Everyone Loves them|Scoreboard phase: Gain FF for each matchup where there is at least one standing Snotling.
+475|ogre|Survival of the weakest|Response: When a Snotling becomes injured, exhaust this card to place this Snotling standing at any matchup.
+476|ogre|Snack Time|Matchup action: Exhaust this card to discard a Snotling from a matchup: a downed non star player Ogre may immediately use the BONES(regen? crossed-bones icon) skill.
+477|ogre|One more Snotling|Matchup action: Exhaust this card to commit a Snotling from your deck or your discard pile to any matchup. Then shuffle your discard pile back into your deck.
+545|amazon|The Daughters of the Gods|End of Game: For each Amazon Star Player on the team, gain FFF.
+546|amazon|Blessing of Rigg|Scoreboard phase: Exhaust this card to gain 2 Star Power at a matchup where you only have Amazon players committed.
+547|amazon|Lustria Technic|Response: Each time an opposing player fails a tackle attempt on an Amazon player with the Dodge ability, gain F.
+548|amazon|Agility and precision|Response: When an Amazon would become the ball carrier, exhaust this card to give the ball to any Amazon committed to the same matchup and gain F.
+549|amazon|Exceeding|Matchup Action: If there is a choice of skills to use when committing a player to a matchup, exhaust this card to use all skills instead of choosing from the available options. End of Game: Gain FF.
+550|amazon|Flash Replacement|Matchup Action: Exhaust this card to choose 1 card to discard from your hand and then draw a card.
+776|tzeentch|A Perfect Plan|Scoreboard phase: If you win a matchup where over half of your players have a Mutation gain FF.
+777|tzeentch|Big Plan|Matchup action: Exhaust this card to swap 2 of your players with each other at any matchup.
+778|tzeentch|Changing Mutation|Matchup action: Exhaust this card to discard a Mutation assigned to a player and assign him a new one.
+779|tzeentch|A Perfect Plan (copy 2; text says "match" instead of "matchup")|Scoreboard phase: If you win a matchup where over half of your players have a Mutation gain FF.
+780|tzeentch|Unbridled Mutation|Matchup action: Exhaust this card to increase the Power of one of your players with a Mutation by 2 until the end of the Scoreboard Phase.
+781|tzeentch|Favor of Tzeentch|Response: When you gain a Mutation, you may exhaust this card to look at the top card of the Mutation deck. You may discard it and draw the next one instead.
+835|imperial|Big Announcement|Matchup action: Assign this card to a matchup without any players. If you win this matchup, gain FF during the Scoreboard phase.
+836|imperial|Strategic Reminder|Matchup action: Move a Banner from one matchup to another in which you have players committed.
+837|imperial|Uncontrollable|Response: If one of your players is the ball carrier in a matchup and another of your players is assigned to the same matchup, exhaust this card to give him the ball.
+838|imperial|Teamplay|Response: If one of your players becomes the ball carrier, exhaust this card. You may pass the ball to another of your players in the same matchup.
+839|imperial|Clothes make Nobleman|Scoreboard phase: For each Noble ball carrier, gain F.
+840|imperial|We will not fall!|Response: When one of your players is injured, place a Banner of Glory on this matchup.
+841|blackorcs|Chomp!|Response: each time a Chomp! token is triggered, gain F.
+842|blackorcs|Here, ar' your' teeth'|Matchup action: exhaust this card to move a Chomp! token (from your reserve or another matchup) to the matchup of your choice.
+843|blackorcs|Hit hard' to be loved|Scoreboard phase: gain FFF for each matchup won with 2 Chomp! tokens still present.
+844|blackorcs|Jaw' Break'er|Matchup action: exhaust this card to place a Chomp! token to a matchup.
+845|blackorcs|I hit' hard'er|Scoreboard phase: increase your team's Power by 1 in each match where the opponent has more downed players than you.
+846|blackorcs|I run fast'er|Response: When an opponent uses SPRINT, you can exhaust this card to use SPRINT instead of them.
