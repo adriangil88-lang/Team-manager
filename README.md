@@ -34,3 +34,6 @@ Reconstruir el HTML: `python3 scripts/build_html.py` desde la raíz del proyecto
 
 ## Aviso
 Proyecto de aficionado, sin ánimo de lucro. Blood Bowl y sus marcas pertenecen a Games Workshop; el juego de cartas fue publicado por Fantasy Flight / Edge. Las imágenes proceden de un mod de Tabletop Simulator aportado por el autor del proyecto.
+
+## Modo sin conexión
+Tras cambiar archivos de docs/ ejecutar `python3 tools/mk_offline.py` (regenera sw.js con versión nueva y offline-files.json, e inyecta el aviso «Instalación completa» de docs/offline.js).
